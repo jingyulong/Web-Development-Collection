@@ -39,6 +39,22 @@
   - [ReSharper](https://www.jetbrains.com/resharper/) -实时分析代码质量、改善代码风格、代码重构，非常强大。
   - [Son of Obsidian](https://studiostyl.es/schemes/son-of-obsidian) -这是VS主题，我非常喜欢的配色。
   - [FileIcons](https://github.com/madskristensen/FileIcons) -This extensions adds file icons to Solution Explorer for files that Visual Studio doesn't provide icons for.
+- Pi Coding Agent Packages (终端 AI 编程代理 [pi.dev](https://pi.dev) 的插件，安装方式：`pi install npm:<包名>`)
+
+  - [pi-web-access](https://github.com/nicobailon/pi-web-access) -Web 搜索、URL 抓取、GitHub 仓库克隆、PDF 提取、YouTube 视频理解，支持 OpenAI/Brave/Tavily 等多家搜索提供商。
+
+  - [pi-subagents](https://github.com/earendil-works/pi) -子代理委派：并行、串行、脚本化、异步等多种工作流，适合把独立子任务交给专门的 agent。
+
+  - [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) -MCP (Model Context Protocol) 适配器，让 pi 连接任意 MCP 服务器（如 Playwright 浏览器自动化）。
+
+  - [pi-lens](https://github.com/nicobailon/pi-lens) -代码智能套件：LSP 诊断、ast-grep 安全规则、复杂度检测、项目体检，写代码前先扫一遍错误。
+
+  - [pi-readseek](https://github.com/marksummit/pi-readseek) -带锚点的读写工具：按行哈希安全编辑、AST 结构化搜索、符号重命名，替代 grep/sed 的可靠方案。
+
+  - [pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory) -持久记忆 + 会话历史搜索 + 密钥扫描（SQLite FTS5）。跨会话记住决策和偏好，默认零上下文注入，不怕上下文爆炸。
+
+  - [pi-observational-memory](https://github.com/elpapi42/pi-observational-memory) -观察式记忆：长会话中后台提炼观察与反思，压缩时不丢细节，专治超长任务的记忆断层。
+
 - Javascript Libraries 
 
   - [swiper](https://github.com/nolimits4web/swiper)-Most modern mobile touch slider with hardware accelerated transitions 
