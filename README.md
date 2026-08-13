@@ -49,7 +49,11 @@
 ### 🤖 Pi Coding Agent Packages
 
 > [!TIP]
-> 终端 AI 编程代理 [pi.dev](https://pi.dev) 的插件，安装方式：`pi install npm:<包名>`
+> 终端 AI 编程代理 [pi.dev](https://pi.dev) 的插件。一键安装全部 7 个：
+>
+> ```bash
+> for p in pi-web-access pi-subagents pi-mcp-adapter pi-lens pi-readseek pi-hermes-memory pi-observational-memory; do pi install npm:$p; done
+> ```
 
 | 插件 | 简介 |
 | --- | --- |
