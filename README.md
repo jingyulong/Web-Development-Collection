@@ -59,6 +59,7 @@
 > pi install npm:pi-readseek
 > pi install npm:pi-hermes-memory
 > pi install npm:pi-observational-memory
+> pi install npm:pi-session-summary
 > ```
 
 | 插件 | 简介 |
@@ -70,6 +71,7 @@
 | [pi-readseek](https://github.com/marksummit/pi-readseek) <img src="https://img.shields.io/npm/v/pi-readseek" alt="npm"> | 带锚点的读写工具：按行哈希安全编辑、AST 结构化搜索、符号重命名，替代 grep/sed 的可靠方案 |
 | [pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory) <img src="https://img.shields.io/npm/v/pi-hermes-memory" alt="npm"> | 持久记忆 + 会话历史搜索 + 密钥扫描（SQLite FTS5）。跨会话记住决策和偏好，默认零上下文注入 |
 | [pi-observational-memory](https://github.com/elpapi42/pi-observational-memory) <img src="https://img.shields.io/npm/v/pi-observational-memory" alt="npm"> | 观察式记忆：长会话中后台提炼观察与反思，压缩时不丢细节，专治超长任务的记忆断层 |
+| [pi-session-summary](https://github.com/pasky/pi-session-summary) <img src="https://img.shields.io/npm/v/pi-session-summary" alt="npm"> | 自动生成并持续更新一行会话摘要作为会话名，显示在状态栏和 `/resume` 会话列表，终端标签同步更新；多开会话一眼分清（pi 作者 pasky 出品） |
 
 ### 📚 Javascript Libraries
 
