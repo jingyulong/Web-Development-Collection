@@ -80,6 +80,8 @@
 | --- | --- |--- |
 | Pi package + git（官方推荐） | 把 skill 打成普通目录或 npm 包（skills/<name>/SKILL.md），推到内网 Git；各人执行 pi install git:<repo-url>@v1.0.0（个人配置写入 ~/.pi/agent/settings.json）；在项目内共享时加 --local（写入项目 .pi/settings.json）最推荐； | 有版本标签、可评审、可回滚 |
 
+先把现有 skill 整理成一个 Git 仓（skills/<name>/SKILL.md + scripts），在内网 Git 建私有仓 → 项目内共享用 pi install --local git:<url>@v1.0.0，个人全局用 pi install git:<url>@v1.0.0 → 等团队有跨 Agent（Claude Code/Codex/Pi 混用）和“经验沉淀、统计”需求时，再上 TeamAI-CLI 做管理层。
+
 ### 📚 Javascript Libraries
 
 | 库 | 简介 |
