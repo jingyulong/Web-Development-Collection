@@ -75,8 +75,10 @@
 
 #### Pi 原生工作流
 社区最佳实践：Git 仓做 source of truth + tag 固定版本 + PR 评审 + CI 检查 frontmatter 和密钥；分享的 SKILL.md 要写清 description 中的触发条件；disable-model-invocation: true 可隐藏不想被自动调用或已弃用的项。
+
 | 方式 | 怎么做 | 适用 |
-|Pi package + git（官方推荐）| 把 skill 打成普通目录或 npm 包（skills/<name>/SKILL.md），推到内网 Git；各人执行 pi install git:<repo-url>@v1.0.0（个人配置写入 ~/.pi/agent/settings.json）；在项目内共享时加 --local（写入项目 .pi/settings.json）最推荐；| 有版本标签、可评审、可回滚 |
+| --- | --- |--- |
+| Pi package + git（官方推荐） | 把 skill 打成普通目录或 npm 包（skills/<name>/SKILL.md），推到内网 Git；各人执行 pi install git:<repo-url>@v1.0.0（个人配置写入 ~/.pi/agent/settings.json）；在项目内共享时加 --local（写入项目 .pi/settings.json）最推荐； | 有版本标签、可评审、可回滚 |
 
 ### 📚 Javascript Libraries
 
