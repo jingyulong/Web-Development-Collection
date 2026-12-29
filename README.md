@@ -189,6 +189,15 @@
 | [Iconfont](https://www.iconfont.cn/) | 国内功能很强大且图标内容很丰富的矢量图标库，阿里巴巴体验团队倾力打造 |
 | [Material](https://material.io/) | A design system backed by open-source code that helps teams build high-quality digital experiences |
 
+### 字体
+
+界面字体：Noto Sans SC（思源黑体），字重 400 常规
+代码和终端字体：Maple Mono CN，字重 400 常规
+已安装 Maple Mono 官方 v7.9，共 16 个样式（含各字重与斜体）
+默认宽度 600：16px 下英文字符宽 9.6px、中文字宽 19.2px，严格保持 2:1 对齐
+内置简体中文（文源圆体）
+带编程连字、圆角字形
+
 ## 📕 Books
 
 ### 👨‍💻 Programming
